@@ -1,29 +1,48 @@
+
 {
   "expo": {
-    "name": "er-rishav-sethi-app",
+    "name": "Er. Rishav Sethi",
     "slug": "er-rishav-sethi-app",
-    "version": "1.0.0",
+    "owner": "rhythm8877-2",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "ios": {
-      "supportsTablet": true
+      "icon": "./assets/ios-icon.png",
+      "supportsTablet": false,
+      "buildNumber": "2",
+      "bundleIdentifier": "com.rishavsethi.app",
+      "infoPlist": {
+        "UIDeviceFamily": [1],
+        "LSRequiresIPhoneOS": true,
+        "UIRequiresFullScreen": true,
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "This app needs access to your camera to take photos for your profile.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to select photos for your profile."
+      }
     },
     "android": {
+      "icon": "./assets/android-icon.png",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/android-icon.png",
+        "backgroundColor": "#7C3AED"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "versionCode": 2,
+      "permissions": [
+        "CAMERA"
+      ],
+      "package": "com.rishavsethi.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f2aa2404-33f3-4ea5-a0ed-a942e1a869c4"
+      }
     }
   }
 }
